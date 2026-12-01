@@ -174,6 +174,15 @@ carry it with jet text on top.
 
 ## COSMIC Desktop
 
+**Theme pack (COSMIC 1.12 or later):** download
+[Sumi.zip](https://github.com/atraxsrc/cosmic-sumi-theme/releases/latest/download/Sumi.zip),
+then Settings → Desktop → Appearance → **Import** and pick it. One file
+sets the theme, wallpaper and fonts, and adds Sumi to the Dark themes there.
+Icons still come from `./icons/install.sh` (see Icons below), and the
+terminals, apps and cursor from their own sections.
+
+Without the pack:
+
 Settings → Desktop → Appearance → **Dark** → **Import** → `cosmic/Sumi.ron`
 
 Or from a terminal in this folder, which takes the whole file:
